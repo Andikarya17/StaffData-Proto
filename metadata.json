@@ -1,0 +1,5 @@
+{
+  "name": "B-Stat Realtime Tracker",
+  "description": "A professional basketball statistics tracking application featuring match information entry, roster management (starters/bench), and real-time on-court statistics tracking with automatic percentage calculations.",
+  "requestFramePermissions": []
+}
